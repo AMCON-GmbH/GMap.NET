@@ -23,8 +23,8 @@ https://github.com/judero01col/GMap.NET/blob/master/README.md#release-notes
 
   </PropertyGroup>  
   <ItemGroup>
-    <PackageReference Include="GMap.NET.WinForms" Version="$(PackageVersion)" />
-    <PackageReference Include="GMap.NET.WinPresentation" Version="$(PackageVersion)" />
+    <PackageReference Include="AMCON.GMap.NET.WinForms" Version="$(PackageVersion)" />
+    <PackageReference Include="AMCON.GMap.NET.WinPresentation" Version="$(PackageVersion)" />
     <None Include="reame.txt" Pack="true" PackagePath="lib\reame.txt" />
   </ItemGroup>
 </Project>
