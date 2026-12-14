@@ -6,37 +6,16 @@ GMap.NET Windows Forms, Presentation & Avalonia is an excellent open source, pow
 Allows the use of routing, geocoding, directions and maps from Google, Yahoo!, Bing, OpenStreetMap, ArcGIS, Pergo, SigPac, Yendux, Mapy.cz, Maps.lt, iKarte.lv, NearMap, HereMap, CloudMade, WikiMapia, MapQuest and many more.
 
 # Installing
-GMap.NET is available as a Nuget package from:
 
-https://www.nuget.org/packages/GMap.NET.Core
+Use the AMCON package feed for this fork. The public GMap.NET packages with the same version numbers have different APIs and dependencies.
 
-https://www.nuget.org/packages/GMap.NET.WinForms
-
-https://www.nuget.org/packages/GMap.NET.WinForms.Utils
-
-https://www.nuget.org/packages/GMap.NET.WinPresentation 
-
-https://www.nuget.org/packages/GMap.NET.WinAvalonia 
-
-Are installable using the following command in the Package Manager Console:
-
-```
-PM> Install-Package GMap.NET.Core
-```
-```
-PM> Install-Package GMap.NET.WinForms
-```
-```
-PM> Install-Package GMap.NET.WinForms.Utils
-```
-```
-PM> Install-Package GMap.NET.WinPresentation
-```
-```
-PM> Install-Package GMap.NET.WinAvalonia
+```powershell
+Install-Package AMCON.GMap.NET.Core
+Install-Package AMCON.GMap.NET.WinForms
+Install-Package AMCON.GMap.NET.WinPresentation
 ```
 
-If you wish to use the cutting-edge version of gmaps-api-net, then you can clone the repository (or download the zip) and build the class library yourself. This should require minimal set-up, and also allows you to develop extra features for your own use (or to push upstream using a pull request for everyone else to use!).
+Both UI packages depend on AMCON.GMap.NET.Core. Replace existing references to the corresponding upstream packages. Assembly names and namespaces remain unchanged.
 
 # Documentation
 https://github.com/judero01col/GMap.NET/wiki
